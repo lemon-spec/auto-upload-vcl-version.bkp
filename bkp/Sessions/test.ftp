@@ -1,0 +1,8 @@
+[FTPSyncSession]
+SessionName=test
+FTPServer=localhost
+Username=test
+Password=test
+FTPPath=/
+SourcePath=D:\FTP_SEND
+Interval=10

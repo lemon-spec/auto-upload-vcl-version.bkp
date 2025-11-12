@@ -1,0 +1,70 @@
+[2025-06-13 20:14:29] [SUCCESS] Configuration loaded successfully
+[2025-06-13 20:14:30] [INFO] Starting sync process...
+[2025-06-13 20:14:30] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 20:14:30] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:14:30] [INFO] Sync cycle completed - No files found
+[2025-06-13 20:14:36] [INFO] Stopping sync process...
+[2025-06-13 20:14:41] [WARNING] Force terminating sync thread
+[2025-06-13 20:14:41] [INFO] Sync process stopped
+[2025-06-13 20:14:41] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 20:15:48] [INFO] Log cleared
+[2025-06-13 20:42:30] [SUCCESS] Configuration loaded successfully
+[2025-06-13 20:42:31] [INFO] Starting sync process...
+[2025-06-13 20:42:31] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 20:42:31] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:42:31] [INFO] Sync cycle completed - No files found
+[2025-06-13 20:42:42] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:42:42] [INFO] Sync cycle completed - No files found
+[2025-06-13 20:42:45] [INFO] Stopping sync process...
+[2025-06-13 20:42:50] [WARNING] Force terminating sync thread
+[2025-06-13 20:42:50] [INFO] Sync process stopped
+[2025-06-13 20:42:50] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 20:42:51] [SUCCESS] FTP connection test successful
+[2025-06-13 20:42:59] [INFO] Starting sync process...
+[2025-06-13 20:42:59] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 20:42:59] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:42:59] [INFO] Sync cycle completed - No files found
+[2025-06-13 20:43:03] [INFO] Stopping sync process...
+[2025-06-13 20:43:08] [WARNING] Force terminating sync thread
+[2025-06-13 20:43:08] [INFO] Sync process stopped
+[2025-06-13 20:43:08] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 20:43:21] [INFO] Starting sync process...
+[2025-06-13 20:43:21] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 20:43:21] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:43:21] [INFO] Found file: CentOS-6.6-x86_64-minimal.iso
+[2025-06-13 20:43:22] [SUCCESS] Successfully transferred: CentOS-6.6-x86_64-minimal.iso
+[2025-06-13 20:43:22] [INFO] Deleted local file: CentOS-6.6-x86_64-minimal.iso
+[2025-06-13 20:43:22] [INFO] Found file: CentOS-7-x86_64-Minimal-1602-99.iso
+[2025-06-13 20:43:24] [SUCCESS] Successfully transferred: CentOS-7-x86_64-Minimal-1602-99.iso
+[2025-06-13 20:43:24] [INFO] Deleted local file: CentOS-7-x86_64-Minimal-1602-99.iso
+[2025-06-13 20:43:24] [INFO] Found file: Debian_12.0.0_VMM.7z
+[2025-06-13 20:43:26] [SUCCESS] Successfully transferred: Debian_12.0.0_VMM.7z
+[2025-06-13 20:43:26] [INFO] Deleted local file: Debian_12.0.0_VMM.7z
+[2025-06-13 20:43:26] [INFO] Scanning subdirectory: FTP
+[2025-06-13 20:43:26] [INFO] Found file: FTP\New Text Document.txt
+[2025-06-13 20:43:26] [SUCCESS] Successfully transferred: FTP\New Text Document.txt
+[2025-06-13 20:43:26] [INFO] Deleted local file: FTP\New Text Document.txt
+[2025-06-13 20:43:26] [INFO] Removed empty directory: FTP
+[2025-06-13 20:43:26] [SUCCESS] Sync cycle completed - Found: 4, Transferred: 4
+[2025-06-13 20:43:37] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:43:37] [INFO] Sync cycle completed - No files found
+[2025-06-13 20:43:48] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 20:43:48] [INFO] Sync cycle completed - No files found
+[2025-06-13 20:43:54] [INFO] Stopping sync process...
+[2025-06-13 20:43:59] [WARNING] Force terminating sync thread
+[2025-06-13 20:43:59] [INFO] Sync process stopped
+[2025-06-13 20:43:59] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 21:10:25] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:10:26] [INFO] Protocol changed to: FTP
+[2025-06-13 21:16:10] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:16:11] [ERROR] SFTP connection test failed
+[2025-06-13 21:16:21] [INFO] Protocol changed to: FTP
+[2025-06-13 21:16:26] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:16:27] [INFO] Protocol changed to: FTP
+[2025-06-13 21:17:50] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:17:51] [INFO] Protocol changed to: FTP
+[2025-06-13 21:17:52] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:17:53] [INFO] Protocol changed to: FTP
+[2025-06-13 21:17:54] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:17:56] [INFO] Protocol changed to: FTP
+[2025-06-13 21:17:57] [INFO] Protocol changed to: SFTP

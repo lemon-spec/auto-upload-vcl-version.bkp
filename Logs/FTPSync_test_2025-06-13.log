@@ -1,0 +1,12 @@
+[2025-06-13 20:15:53] [SUCCESS] Session loaded: test
+[2025-06-13 20:42:19] [SUCCESS] Session loaded: test
+[2025-06-13 21:10:36] [SUCCESS] Session loaded: test
+[2025-06-13 21:10:41] [INFO] Protocol changed to: SFTP
+[2025-06-13 21:10:43] [INFO] Starting sync process...
+[2025-06-13 21:10:43] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 21:10:44] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 21:10:44] [INFO] Sync cycle completed - No files found
+[2025-06-13 21:10:52] [INFO] Stopping sync process...
+[2025-06-13 21:10:57] [WARNING] Force terminating sync thread
+[2025-06-13 21:10:57] [INFO] Sync process stopped
+[2025-06-13 21:10:57] [INFO] *** Settings unlocked - safe to modify ***

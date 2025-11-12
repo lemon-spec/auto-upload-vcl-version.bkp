@@ -1,0 +1,156 @@
+[2025-06-13 18:53:43] [INFO] Log cleared
+[2025-06-13 18:53:44] [INFO] Log cleared
+[2025-06-13 18:57:47] [SUCCESS] FTP connection test successful
+[2025-06-13 18:57:53] [SUCCESS] Configuration saved successfully
+[2025-06-13 18:57:55] [SUCCESS] Configuration loaded successfully
+[2025-06-13 18:58:15] [SUCCESS] Configuration saved successfully
+[2025-06-13 18:58:16] [INFO] Starting sync process...
+[2025-06-13 18:58:16] [INFO] Scanning for new files...
+[2025-06-13 18:58:17] [INFO] Processing files...
+[2025-06-13 18:58:19] [SUCCESS] Sync cycle completed
+[2025-06-13 18:58:29] [INFO] Scanning for new files...
+[2025-06-13 18:58:30] [INFO] Processing files...
+[2025-06-13 18:58:32] [SUCCESS] Sync cycle completed
+[2025-06-13 18:58:42] [INFO] Scanning for new files...
+[2025-06-13 18:58:43] [INFO] Processing files...
+[2025-06-13 18:58:45] [SUCCESS] Sync cycle completed
+[2025-06-13 18:58:55] [INFO] Scanning for new files...
+[2025-06-13 18:58:56] [INFO] Processing files...
+[2025-06-13 18:58:58] [SUCCESS] Sync cycle completed
+[2025-06-13 18:59:09] [INFO] Scanning for new files...
+[2025-06-13 18:59:10] [INFO] Processing files...
+[2025-06-13 18:59:12] [SUCCESS] Sync cycle completed
+[2025-06-13 18:59:22] [INFO] Scanning for new files...
+[2025-06-13 18:59:23] [INFO] Processing files...
+[2025-06-13 18:59:25] [INFO] Sync process stopped
+[2025-06-13 18:59:26] [INFO] Starting sync process...
+[2025-06-13 18:59:26] [INFO] Scanning for new files...
+[2025-06-13 18:59:27] [INFO] Processing files...
+[2025-06-13 18:59:29] [SUCCESS] Sync cycle completed
+[2025-06-13 18:59:39] [INFO] Scanning for new files...
+[2025-06-13 18:59:40] [INFO] Processing files...
+[2025-06-13 18:59:42] [INFO] Sync process stopped
+[2025-06-13 19:00:02] [INFO] Starting sync process...
+[2025-06-13 19:00:02] [INFO] Scanning for new files...
+[2025-06-13 19:00:03] [INFO] Processing files...
+[2025-06-13 19:00:05] [SUCCESS] Sync cycle completed
+[2025-06-13 19:00:44] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:02:33] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:02:34] [INFO] Starting sync process...
+[2025-06-13 19:02:34] [INFO] Scanning for new files...
+[2025-06-13 19:02:35] [INFO] Processing files...
+[2025-06-13 19:02:37] [SUCCESS] Sync cycle completed
+[2025-06-13 19:02:47] [INFO] Scanning for new files...
+[2025-06-13 19:02:48] [INFO] Processing files...
+[2025-06-13 19:02:50] [INFO] Sync process stopped
+[2025-06-13 19:02:58] [INFO] Starting sync process...
+[2025-06-13 19:02:58] [INFO] Scanning for new files...
+[2025-06-13 19:02:59] [INFO] Processing files...
+[2025-06-13 19:03:01] [SUCCESS] Sync cycle completed
+[2025-06-13 19:07:01] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:07:08] [SUCCESS] FTP connection test successful
+[2025-06-13 19:07:10] [INFO] Starting sync process...
+[2025-06-13 19:07:10] [INFO] Scanning for new files in: D:\FTP_SEND
+[2025-06-13 19:07:10] [INFO] Found file: GSP1RMCPRXFRER_EN_DVD.ISO
+[2025-06-13 19:07:22] [SUCCESS] Successfully transferred: GSP1RMCPRXFRER_EN_DVD.ISO
+[2025-06-13 19:07:22] [INFO] Deleted local file: GSP1RMCPRXFRER_EN_DVD.ISO
+[2025-06-13 19:07:22] [SUCCESS] Sync cycle completed - Found: 1, Transferred: 1
+[2025-06-13 19:07:32] [INFO] Scanning for new files in: D:\FTP_SEND
+[2025-06-13 19:07:32] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:07:42] [INFO] Scanning for new files in: D:\FTP_SEND
+[2025-06-13 19:07:42] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:07:52] [INFO] Scanning for new files in: D:\FTP_SEND
+[2025-06-13 19:07:52] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:08:02] [INFO] Scanning for new files in: D:\FTP_SEND
+[2025-06-13 19:08:02] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:08:12] [INFO] Scanning for new files in: D:\FTP_SEND
+[2025-06-13 19:08:12] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:17:21] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:17:23] [SUCCESS] FTP connection test successful
+[2025-06-13 19:17:33] [INFO] Starting sync process...
+[2025-06-13 19:17:33] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:17:33] [INFO] Scanning subdirectory: FTP
+[2025-06-13 19:17:33] [INFO] Found file: FTP\New Text Document.txt
+[2025-06-13 19:17:33] [SUCCESS] Successfully transferred: FTP\New Text Document.txt
+[2025-06-13 19:17:33] [INFO] Deleted local file: FTP\New Text Document.txt
+[2025-06-13 19:17:33] [INFO] Removed empty directory: FTP
+[2025-06-13 19:17:33] [SUCCESS] Sync cycle completed - Found: 1, Transferred: 1
+[2025-06-13 19:17:43] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:17:43] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:17:53] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:17:53] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:18:03] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:18:03] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:21:59] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:22:00] [INFO] Starting sync process...
+[2025-06-13 19:22:00] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:22:00] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:22:02] [INFO] Stopping sync process...
+[2025-06-13 19:22:07] [WARNING] Force terminating sync thread
+[2025-06-13 19:22:07] [INFO] Sync process stopped
+[2025-06-13 19:24:42] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:24:43] [SUCCESS] FTP connection test successful
+[2025-06-13 19:24:47] [INFO] Log cleared
+[2025-06-13 19:30:48] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:30:49] [SUCCESS] FTP connection test successful
+[2025-06-13 19:33:31] [INFO] New session window created
+[2025-06-13 19:33:35] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:33:41] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:33:58] [INFO] Starting sync process...
+[2025-06-13 19:33:58] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:33:58] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:34:03] [INFO] Stopping sync process...
+[2025-06-13 19:34:08] [WARNING] Force terminating sync thread
+[2025-06-13 19:34:08] [INFO] Sync process stopped
+[2025-06-13 19:34:15] [INFO] New session window created
+[2025-06-13 19:34:38] [INFO] New session window created
+[2025-06-13 19:34:40] [INFO] New session window created
+[2025-06-13 19:34:46] [INFO] New session window created
+[2025-06-13 19:34:54] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:34:56] [SUCCESS] FTP connection test successful
+[2025-06-13 19:40:47] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:40:53] [SUCCESS] Session saved as: test
+[2025-06-13 19:41:05] [SUCCESS] Session loaded: test
+[2025-06-13 19:41:09] [SUCCESS] FTP connection test successful
+[2025-06-13 19:41:11] [INFO] Starting sync process...
+[2025-06-13 19:41:11] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:41:11] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:41:14] [SUCCESS] FTP connection test successful
+[2025-06-13 19:41:17] [INFO] Stopping sync process...
+[2025-06-13 19:41:22] [WARNING] Force terminating sync thread
+[2025-06-13 19:41:22] [INFO] Sync process stopped
+[2025-06-13 19:42:00] [SUCCESS] Session loaded: test
+[2025-06-13 19:47:49] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:47:51] [INFO] Starting sync process...
+[2025-06-13 19:47:51] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 19:47:51] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:47:51] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:47:58] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:48:02] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:48:02] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:48:02] [INFO] Stopping sync process...
+[2025-06-13 19:48:07] [WARNING] Force terminating sync thread
+[2025-06-13 19:48:07] [INFO] Sync process stopped
+[2025-06-13 19:48:07] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 19:48:48] [SUCCESS] Session loaded: test
+[2025-06-13 19:48:51] [INFO] Starting sync process...
+[2025-06-13 19:48:51] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 19:48:51] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:48:51] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:49:00] [INFO] Stopping sync process...
+[2025-06-13 19:49:05] [WARNING] Force terminating sync thread
+[2025-06-13 19:49:05] [INFO] Sync process stopped
+[2025-06-13 19:49:05] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 19:54:11] [SUCCESS] Configuration loaded successfully
+[2025-06-13 19:54:12] [INFO] Starting sync process...
+[2025-06-13 19:54:12] [INFO] *** Settings locked during sync for safety ***
+[2025-06-13 19:54:12] [INFO] Scanning for files recursively in: D:\FTP_SEND
+[2025-06-13 19:54:12] [INFO] Sync cycle completed - No files found
+[2025-06-13 19:54:14] [INFO] Stopping sync process...
+[2025-06-13 19:54:19] [WARNING] Force terminating sync thread
+[2025-06-13 19:54:19] [INFO] Sync process stopped
+[2025-06-13 19:54:19] [INFO] *** Settings unlocked - safe to modify ***
+[2025-06-13 19:56:35] [SUCCESS] Session loaded: test
+[2025-06-13 19:56:40] [SUCCESS] Session loaded: test
+[2025-06-13 19:56:45] [SUCCESS] Session loaded: test
+[2025-06-13 19:57:06] [INFO] Log cleared
